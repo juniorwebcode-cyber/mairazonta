@@ -1,0 +1,6 @@
+{
+  "name": "Isa Baby Store",
+  "description": "Loja oficial da Isa Baby (@iza.babyy) — Conjuntos bunda rica, calcinhas, laços, bolsas e peças personalizadas em atacado e varejo com envio para todo o Brasil.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

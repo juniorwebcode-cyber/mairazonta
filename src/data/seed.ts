@@ -1,0 +1,348 @@
+import { Product, StoreSettings } from '../types.ts';
+
+export const DEFAULT_SETTINGS: StoreSettings = {
+  storeName: 'Maira Zonta',
+  instagramHandle: '@mairazonta_semijoias',
+  instagramUrl: 'https://www.instagram.com/mairazonta_semijoias/',
+  whatsappNumber: '5518988089841',
+  whatsappDisplay: '(18) 98808-9841',
+  shopeeUrl: '',
+  bio: 'Brilho que não apaga nem quando o dia termina. Acessórios que elevam qualquer produção — qualidade e garantia em cada detalhe. Vip Gold @qsbauru.',
+  heroTitle: 'Brilho que não apaga nem quando o dia termina.',
+  heroSubtitle:
+    'Semijoias selecionadas com banho de ouro 18k, garantia em cada detalhe, Coleção Be Life e lenços de cetim pensados para elevar qualquer produção — todos os dias.',
+  announcement:
+    'Maira Zonta Semijoias (@mairazonta_semijoias) · Vip Gold @qsbauru · WhatsApp (18) 98808-9841',
+  cityState: 'Rua Rio Negro, 365 · Jardim Iporã',
+  wholesaleMinQty: 4,
+  postsCount: '31',
+  followersCount: '699',
+  footerNote:
+    '© 2026 Maira Zonta Semijoias e Acessórios (@mairazonta_semijoias). Qualidade e garantia em cada detalhe.',
+  updatedAt: new Date().toISOString(),
+};
+
+const now = new Date().toISOString();
+
+export const DEFAULT_PRODUCTS: Product[] = [
+  {
+    id: 'bracelete-inspiracao',
+    name: 'Bracelete Inspiração Ouro 18k',
+    category: 'pulseiras-braceletes',
+    description:
+      'Bracelete estruturado de fecho articulado com design inspirado na alta joalheria parisiense. Peça marcante que transforma produções básicas ou sofisticadas. Em até 3x de R$ 70,00.',
+    priceRetail: 210.0,
+    priceWholesale: 175.0,
+    minWholesaleQty: 4,
+    imageUrl: '/src/assets/images/mz_bracelete_inspiracao_1798653596283.jpg',
+    sizes: ['Único (6 cm)', 'Médio (6,4 cm)'],
+    badge: '3x R$ 70,00',
+    stock: 10,
+    allowPersonalization: true,
+    featured: true,
+    active: true,
+    updatedAt: now,
+  },
+  {
+    id: 'escapulario-be-life',
+    name: 'Escapulário Nossa Senhora Cruz Lisa & Cristal',
+    category: 'colecao-be-life',
+    description:
+      'Coleção Be Life: escapulário delicado banhado a ouro 18k com duas medalhas — cruz lisa espelhada e cruz cravejada em zircônias cristais. Fé, proteção e brilho sutil. Em até 2x de R$ 90,00.',
+    priceRetail: 180.0,
+    priceWholesale: 150.0,
+    minWholesaleQty: 4,
+    imageUrl: '/src/assets/images/mz_editorial_feature_1798653582769.jpg',
+    sizes: ['60 cm'],
+    badge: 'Coleção Be Life',
+    stock: 14,
+    allowPersonalization: true,
+    featured: true,
+    active: true,
+    updatedAt: now,
+  },
+  {
+    id: 'pulseira-riviera-baguete',
+    name: 'Pulseira Riviera Baguete Cristal',
+    category: 'colecao-be-life',
+    description:
+      'Coleção Be Life: pulseira riviera sofisticada com cravação contínua de zircônias lapidação baguete cristal e fecho de segurança. Brilho intenso para dia ou noite. Em até 2x de R$ 90,00.',
+    priceRetail: 180.0,
+    priceWholesale: 148.0,
+    minWholesaleQty: 4,
+    imageUrl: '/src/assets/images/mz_pulseira_riviera_1798653594083.jpg',
+    sizes: ['17 cm', '18 cm'],
+    badge: 'Coleção Be Life',
+    stock: 12,
+    allowPersonalization: true,
+    featured: true,
+    active: true,
+    updatedAt: now,
+  },
+  {
+    id: 'brinco-organico-dourado',
+    name: 'Brinco Orgânico Esculpido Dourado',
+    category: 'brincos',
+    description:
+      'Brinco leve com relevo orgânico banhado a ouro 18k de alto brilho. Caimento elegante que ilumina o rosto com praticidade para o dia inteiro. Em até 2x de R$ 36,00.',
+    priceRetail: 72.0,
+    priceWholesale: 58.0,
+    minWholesaleQty: 4,
+    imageUrl: '/src/assets/images/mz_brinco_organico_1798653583227.jpg',
+    sizes: ['Único'],
+    badge: '2x R$ 36,00',
+    stock: 22,
+    allowPersonalization: false,
+    featured: true,
+    active: true,
+    updatedAt: now,
+  },
+  {
+    id: 'brinco-organico-quadrado-cristal',
+    name: 'Brinco Orgânico Quadrado Cristal',
+    category: 'colecao-be-life',
+    description:
+      'Coleção Be Life: base orgânica texturizada dourada com zircônia central lapidação baguete cristal. Perfeito para compor com colares finos e lenços de cetim. Em até 2x de R$ 42,00.',
+    priceRetail: 84.0,
+    priceWholesale: 68.0,
+    minWholesaleQty: 4,
+    imageUrl: '/src/assets/images/mz_brinco_organico_1798653583227.jpg',
+    sizes: ['Único'],
+    badge: 'Coleção Be Life',
+    stock: 18,
+    allowPersonalization: false,
+    featured: true,
+    active: true,
+    updatedAt: now,
+  },
+  {
+    id: 'colar-gota-nylon',
+    name: 'Colar Gota Zircônia Fio de Nylon',
+    category: 'colares',
+    description:
+      'Detalhes dessa joia: impossível não se apaixonar. Ponto de luz em gota de zircônia cristal cravejada em caixa dourada sobre fio de nylon invisível, efeito flutuante na pele.',
+    priceRetail: 98.0,
+    priceWholesale: 78.0,
+    minWholesaleQty: 4,
+    imageUrl: '/src/assets/images/mz_colar_gota_nylon_1798653583044.jpg',
+    sizes: ['40 cm', '45 cm'],
+    badge: 'Mais amado',
+    stock: 20,
+    allowPersonalization: true,
+    featured: true,
+    active: true,
+    updatedAt: now,
+  },
+  {
+    id: 'lenco-cetim-offwhite',
+    name: 'Lenço Cetim Monograma Off-White',
+    category: 'lencos-acessorios',
+    description:
+      'Lenço em cetim toque de seda na paleta off-white e champanhe. Versátil para usar no pescoço, na bolsa, no cabelo ou compondo camisas de alfaiataria. Em até 2x de R$ 30,00.',
+    priceRetail: 60.0,
+    priceWholesale: 46.0,
+    minWholesaleQty: 4,
+    imageUrl: '/src/assets/images/mz_lenco_monograma_1798653608572.jpg',
+    sizes: ['70 x 70 cm'],
+    badge: '2x R$ 30,00',
+    stock: 16,
+    allowPersonalization: false,
+    featured: false,
+    active: true,
+    updatedAt: now,
+  },
+  {
+    id: 'lenco-cetim-noir-ouro',
+    name: 'Lenço Cetim Geométrico Preto & Dourado',
+    category: 'lencos-acessorios',
+    description:
+      'Estampa geométrica clássica em preto e dourado champanhe sobre cetim luminoso. Eleva instantaneamente camisas sociais e looks casuais elegantes. Em até 2x de R$ 30,00.',
+    priceRetail: 60.0,
+    priceWholesale: 46.0,
+    minWholesaleQty: 4,
+    imageUrl: '/src/assets/images/mz_lenco_cetim_1798653595668.jpg',
+    sizes: ['70 x 70 cm'],
+    badge: 'Destaque',
+    stock: 15,
+    allowPersonalization: false,
+    featured: false,
+    active: true,
+    updatedAt: now,
+  },
+  {
+    id: 'brinco-dupla-gota-cristal',
+    name: 'Brinco Dupla Gota Zircônia Cristal',
+    category: 'brincos',
+    description:
+      'Par delicado e luminoso com pedra redonda superior e pingente gota em zircônia cristal, acompanhado por banho de ouro 18k hipoalergênico com garantia.',
+    priceRetail: 110.0,
+    priceWholesale: 88.0,
+    minWholesaleQty: 4,
+    imageUrl: '/src/assets/images/mz_brinco_dupla_gota_1798653596690.jpg',
+    sizes: ['Único'],
+    badge: 'Vip Gold',
+    stock: 14,
+    allowPersonalization: true,
+    featured: false,
+    active: true,
+    updatedAt: now,
+  },
+  {
+    id: 'bracelete-texturizado-atelier',
+    name: 'Bracelete Texturizado Ouro Molten',
+    category: 'pulseiras-braceletes',
+    description:
+      'Bracelete largo de estética orgânica martelada em banho de ouro 18k espelhado. Protagonista absoluto quando usado com camisa aberta ou vestido minimalista.',
+    priceRetail: 195.0,
+    priceWholesale: 158.0,
+    minWholesaleQty: 4,
+    imageUrl: '/src/assets/images/mz_campaign_hero_1798653582512.jpg',
+    sizes: ['Ajustável'],
+    badge: 'Edição Especial',
+    stock: 8,
+    allowPersonalization: false,
+    featured: false,
+    active: true,
+    updatedAt: now,
+  },
+  {
+    id: 'conjunto-ponto-de-luz',
+    name: 'Duo Ponto de Luz & Argola Orgânica',
+    category: 'colares',
+    description:
+      'Combinação harmoniosa com corrente fina dourada de medalha martelada e par de argolas orgânicas leves — equilíbrio perfeito para usar todos os dias.',
+    priceRetail: 138.0,
+    priceWholesale: 112.0,
+    minWholesaleQty: 4,
+    imageUrl: '/src/assets/images/mz_lenco_monograma_1798653608572.jpg',
+    sizes: ['45 cm'],
+    badge: 'Combo',
+    stock: 12,
+    allowPersonalization: true,
+    featured: false,
+    active: true,
+    updatedAt: now,
+  },
+  {
+    id: 'mix-be-life-completo',
+    name: 'Mix Coleção Be Life (Riviera + Brincos)',
+    category: 'colecao-be-life',
+    description:
+      'Nosso trio mais desejado da Coleção Be Life reunido em embalagem presenteável: pulseira riviera baguete cristal acompanhada pelo brinco orgânico quadrado cristal.',
+    priceRetail: 240.0,
+    priceWholesale: 198.0,
+    minWholesaleQty: 4,
+    imageUrl: '/src/assets/images/mz_pulseira_riviera_1798653594083.jpg',
+    sizes: ['17 cm', '18 cm'],
+    badge: 'Presenteável',
+    stock: 9,
+    allowPersonalization: true,
+    featured: false,
+    active: true,
+    updatedAt: now,
+  },
+];
+
+export const CLIENT_HIGHLIGHTS = [
+  {
+    imageUrl: '/src/assets/images/mz_colar_gota_nylon_1798653583044.jpg',
+    customerName: 'Camila Ferreira',
+    city: 'Jardim Iporã',
+    product: 'Colar Gota Zircônia Fio de Nylon',
+    quote:
+      'Impossível não se apaixonar pelo brilho! Uso todos os dias no trabalho e todo mundo pergunta onde comprei. Atendimento carinhoso da Maira.',
+  },
+  {
+    imageUrl: '/src/assets/images/mz_pulseira_riviera_1798653594083.jpg',
+    customerName: 'Fernanda Alves',
+    city: 'Bauru, SP',
+    product: 'Pulseira Riviera Baguete Cristal',
+    quote:
+      'O acabamento da Coleção Be Life impressiona pessoalmente. A cravação baguete tem um brilho sofisticado e o fecho é super seguro.',
+  },
+  {
+    imageUrl: '/src/assets/images/mz_lenco_cetim_1798653595668.jpg',
+    customerName: 'Patrícia Lima',
+    city: 'Presidente Prudente, SP',
+    product: 'Lenço Cetim & Brinco Orgânico',
+    quote:
+      'Combinei o lenço de cetim com o brinco orgânico dourado e minha camisa social ficou com cara de editorial. Voltarei no próximo Bazar das Amigas!',
+  },
+];
+
+export const CARE_TIPS = [
+  {
+    num: '01',
+    title: 'Longe da umidade',
+    text: 'Guarde suas peças em local seco e fechado, longe do vapor do banheiro.',
+  },
+  {
+    num: '02',
+    title: 'Tire para dormir',
+    text: 'Evite atritos e torções delicadas nas correntes e garras durante a noite.',
+  },
+  {
+    num: '03',
+    title: 'Perfumes e cremes',
+    text: 'Espere cosméticos e perfumes secarem completamente antes de colocar suas semijoias.',
+  },
+  {
+    num: '04',
+    title: 'Retire no banho',
+    text: 'Água quente, sabonete e shampoos reduzem o brilho natural do banho de ouro.',
+  },
+  {
+    num: '05',
+    title: 'Porta-joias individual',
+    text: 'Acomode cada peça em saquinhos macios ou divisórias para evitar riscos.',
+  },
+  {
+    num: '06',
+    title: 'Atividades físicas',
+    text: 'Retire antes de treinar ou ir à piscina/mar para preservar a garantia.',
+  },
+];
+
+export const NECKLACE_GUIDE = [
+  { neckline: 'Ombro a ombro', tip: 'Colares curtos ou chokers estruturadas' },
+  { neckline: 'Frente única', tip: 'Colares alongados com pingente delicado' },
+  { neckline: 'Assimétrico', tip: 'Aposte em brincos marcantes e dispense o colar' },
+  { neckline: 'Redondo', tip: 'Mix harmônico de colares curtos e médios' },
+  { neckline: 'Gola alta', tip: 'Correntes longas ou com pingentes em destaque' },
+  { neckline: 'Tomara que caia', tip: 'Gargantilhas, rivieras ou colares curtos' },
+  { neckline: 'Quadrado', tip: 'Colares curtos ou médios acompanhando a linha' },
+  { neckline: 'Gola V', tip: 'Colares delicados que acompanham o formato “V”' },
+];
+
+export const BATH_TYPES = [
+  {
+    tier: 'Bijuteria',
+    detail: 'Base simples com camada decorativa fina — menor durabilidade no uso diário.',
+    highlighted: false,
+  },
+  {
+    tier: 'Folheado',
+    detail: 'Latão com banho leve (flash) — indicado para uso esporádico.',
+    highlighted: false,
+  },
+  {
+    tier: 'Semijoia Maira Zonta',
+    detail: 'Metal nobre revestido com camadas generosas de ouro 18k ou prata, hipoalergênico e com garantia.',
+    highlighted: true,
+  },
+  {
+    tier: 'Joia',
+    detail: 'Confeccionada integralmente em metal maciço nobre como ouro ou prata.',
+    highlighted: false,
+  },
+];
+
+export const BAZAR_EVENT = {
+  eyebrow: 'Encontro Exclusivo',
+  title: 'Bazar das Amigas',
+  subtitle:
+    'Um encontro especial para garimpar novidades, experimentar a Coleção Be Life, tomar um café entre amigas e garantir peças exclusivas.',
+  date: '14 de novembro de 2026',
+  time: 'Das 9h às 13h',
+  address: 'Rua Rio Negro, 365 — Jardim Iporã',
+};

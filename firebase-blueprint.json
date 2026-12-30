@@ -1,0 +1,310 @@
+{
+  "entities": {
+    "Product": {
+      "title": "Product",
+      "description": "Catalog product sold by Isa Baby (retail and wholesale).",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 140
+        },
+        "category": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "description": {
+          "type": "string",
+          "maxLength": 1200
+        },
+        "priceRetail": {
+          "type": "number"
+        },
+        "priceWholesale": {
+          "type": "number"
+        },
+        "minWholesaleQty": {
+          "type": "number"
+        },
+        "imageUrl": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "videoUrl": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "sizes": {
+          "type": "array"
+        },
+        "badge": {
+          "type": "string",
+          "maxLength": 60
+        },
+        "stock": {
+          "type": "number"
+        },
+        "allowPersonalization": {
+          "type": "boolean"
+        },
+        "featured": {
+          "type": "boolean"
+        },
+        "active": {
+          "type": "boolean"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "category",
+        "description",
+        "priceRetail",
+        "priceWholesale",
+        "minWholesaleQty",
+        "imageUrl",
+        "sizes",
+        "stock",
+        "allowPersonalization",
+        "featured",
+        "active"
+      ]
+    },
+    "StoreSettings": {
+      "title": "StoreSettings",
+      "description": "Public configuration for the Isa Baby storefront.",
+      "type": "object",
+      "properties": {
+        "storeName": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 100
+        },
+        "instagramHandle": {
+          "type": "string",
+          "maxLength": 60
+        },
+        "instagramUrl": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "whatsappNumber": {
+          "type": "string",
+          "maxLength": 30
+        },
+        "whatsappDisplay": {
+          "type": "string",
+          "maxLength": 30
+        },
+        "shopeeUrl": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "bio": {
+          "type": "string",
+          "maxLength": 400
+        },
+        "heroTitle": {
+          "type": "string",
+          "maxLength": 160
+        },
+        "heroSubtitle": {
+          "type": "string",
+          "maxLength": 320
+        },
+        "announcement": {
+          "type": "string",
+          "maxLength": 180
+        },
+        "cityState": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "wholesaleMinQty": {
+          "type": "number"
+        },
+        "postsCount": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "followersCount": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "footerNote": {
+          "type": "string",
+          "maxLength": 240
+        }
+      },
+      "required": [
+        "storeName",
+        "instagramHandle",
+        "whatsappNumber",
+        "bio",
+        "heroTitle",
+        "wholesaleMinQty"
+      ]
+    },
+    "Order": {
+      "title": "Order",
+      "description": "Customer order placed through the Isa Baby storefront (contains PII).",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "orderNumber": {
+          "type": "string",
+          "maxLength": 32
+        },
+        "customerName": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 120
+        },
+        "customerPhone": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 30
+        },
+        "customerCity": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "customerAddress": {
+          "type": "string",
+          "maxLength": 240
+        },
+        "customerCep": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "paymentMethod": {
+          "type": "string",
+          "enum": ["pix", "cartao", "whatsapp", "dinheiro", "debito", "credito"]
+        },
+        "origin": {
+          "type": "string",
+          "enum": ["site", "pdv"]
+        },
+        "notes": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "itemsCount": {
+          "type": "number"
+        },
+        "subtotal": {
+          "type": "number"
+        },
+        "discount": {
+          "type": "number"
+        },
+        "amountPaid": {
+          "type": "number"
+        },
+        "change": {
+          "type": "number"
+        },
+        "total": {
+          "type": "number"
+        },
+        "status": {
+          "type": "string",
+          "enum": ["pendente", "producao", "enviado", "concluido", "cancelado"]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "orderNumber",
+        "customerName",
+        "customerPhone",
+        "paymentMethod",
+        "itemsCount",
+        "total",
+        "status"
+      ]
+    },
+    "AdminUser": {
+      "title": "AdminUser",
+      "description": "Trusted administrator UID allowlist for Firestore writes.",
+      "type": "object",
+      "properties": {
+        "email": {
+          "type": "string",
+          "maxLength": 160
+        },
+        "active": {
+          "type": "boolean"
+        }
+      },
+      "required": ["email", "active"]
+    },
+    "Category": {
+      "title": "Category",
+      "description": "Dynamic product category managed from the Admin Panel.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "label": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 60
+        },
+        "subtitle": {
+          "type": "string",
+          "maxLength": 140
+        },
+        "imageUrl": {
+          "type": "string",
+          "maxLength": 500
+        }
+      },
+      "required": ["id", "label"]
+    }
+  },
+  "firestore": {
+    "/products/{productId}": {
+      "schema": { "$ref": "#/entities/Product" },
+      "description": "Publicly readable catalog of Isa Baby products; writable only by verified admins."
+    },
+    "/categories/{categoryId}": {
+      "schema": { "$ref": "#/entities/Category" },
+      "description": "Publicly readable product categories; writable only by verified admins."
+    },
+    "/settings/{settingId}": {
+      "schema": { "$ref": "#/entities/StoreSettings" },
+      "description": "Public storefront configuration documents; writable only by verified admins."
+    },
+    "/orders/{orderId}": {
+      "schema": { "$ref": "#/entities/Order" },
+      "description": "Customer orders containing PII; strictly restricted to admins for read/update/delete."
+    },
+    "/admins/{adminId}": {
+      "schema": { "$ref": "#/entities/AdminUser" },
+      "description": "Admin allowlist documents."
+    }
+  }
+}
